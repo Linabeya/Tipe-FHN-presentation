@@ -4,7 +4,7 @@ Beamer presentation for a TIPE (Travaux d'Initiative Personnelle Encadrés) on t
 
 ## About
 
-This repository contains the LaTeX sources, figures, and Python scripts for a presentation on limit cycles and propagation loops in cardiac electrical dynamics. The talk moves from the biological motivation (spiral waves and cardiac arrhythmias) through the mathematical analysis of the FHN system, an electronic circuit implementation, and numerical simulation of the diffusive FHN model, ending with an interpretation in the context of cardiac defibrillation.
+This repository contains the LaTeX sources, figures, and Python scripts for a presentation on limit cycles and propagation loops in cardiac electrical dynamics. The talk explains the biological motivation (spiral waves and cardiac arrhythmias), the mathematical analysis of the FHN system, an electronic circuit implementation, and numerical simulation of the diffusive FHN model.
 
 ## Presentation outline
 
