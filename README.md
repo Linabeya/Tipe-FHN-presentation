@@ -17,6 +17,6 @@ This repository contains the LaTeX sources, figures, and Python scripts for a pr
 7. **Annexe** — Python source code
 
 ## Presentation
-<a href="presentation.pdf">Test</a>
+<a href="presentation.pdf">Presentation Link</a>
 
 
